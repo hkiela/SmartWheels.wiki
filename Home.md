@@ -1,14 +1,14 @@
 Welcome to the SmartWheels wiki of [www.opteq.nl](www.opteq.nl)
 SmartWheels are robot wheels produced by Opteq Robotics in the Netherlands that make your robot system mobile. 
 
-SmartWheels drive and steer in the same unit
+SmartWheels drive and steer in the same unit.
 
 SmartWheels are selfsupporting, which means that all motioncontrol- and embedded software is on board of the unit. You only need to apply power and a pc cable. The unit takes care of internal status checking and reporting of voltages, currents and errors.
 
 SmartWheels come in different sizes and versions. There is an indoor version with 125 mm wheelsfor smooth floors and an outdoorversion with large inflatable tires of 250 mm.
 Different interfaces are under development like USB, RS485, CAN, Ethernet
 
-The SmartWheel units are easy to connected to a pc application using the SmartWheel GUI (Python3 currently). 
+The SmartWheel units can be connect rather easy to a pc (windows, linux, iOS) using the SmartWheel GUI application. (Python3 currently). 
 
 In this Git-location you find:
 - The embedded software running in the Propeller chip on board
