@@ -1,3 +1,4 @@
+# SmartWheels repository for GUI and firmware
 Welcome to the SmartWheels wiki of [www.opteq.nl](www.opteq.nl)
 SmartWheels are robot wheels produced by Opteq Robotics in the Netherlands that make your robot system mobile. 
 
